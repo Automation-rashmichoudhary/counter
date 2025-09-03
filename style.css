@@ -1,0 +1,30 @@
+.container{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: center;
+    height: 65vh;
+    border-color: green;
+}
+.input-box{
+    border:2px solid green;
+    margin-top: 10px;
+}
+.reset button{
+    border: solid red 2px;
+    margin-top: 10px;
+    length: 20px;
+
+}
+
+.incr-decr {
+    display: flex;
+    justify-content: center;
+    margin: 10px 0;
+}
+
+.incr-decr button {
+    font-size: 2rem;
+    padding: 0.2rem .5rem;
+    margin: 0 7px;
+}
